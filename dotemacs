@@ -1,0 +1,96 @@
+;;; -*- Mode: emacs-lisp -*-
+
+
+;; Added by Package.el.  This must come before configurations of
+;; installed packages.  Don't delete this line.  If you don't want it,
+;; just comment it out by adding a semicolon to the start of the line.
+;; You may delete these explanatory comments.
+;(package-initialize)
+
+(load "~/emacs/main.el")
+(custom-set-variables
+ ;; custom-set-variables was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ '(blink-cursor-delay 0)
+ '(blink-cursor-interval 0)
+ '(blink-cursor-mode nil)
+ '(blink-matching-paren t)
+ '(blink-matching-paren-on-screen t)
+ '(c-default-style "user")
+ '(c-offsets-alist
+   '((topmost-intro-cont . c-lineup-topmost-intro-cont)
+     (substatement-open . +)
+     (inline-open . +)
+     (func-decl-cont . +)))
+ '(column-number-mode t)
+ '(cperl-indent-level 4)
+ '(cvs-invert-ignore-marks '("tag"))
+ '(develock-max-column-plist
+   '(emacs-lisp-mode 80 lisp-interaction-mode w change-log-mode t texinfo-mode t c-mode 80 c++-mode 80 \...))
+ '(diff-switches '("-bu"))
+ '(exec-path
+   '("/usr/local/bin" "/usr/bin" "/bin" "/usr/sbin" "/sbin" "~/bin" "/usr/local/bin" "/usr/X11R6/bin" "/opt/local/bin"))
+ '(gnuserv-program (concat exec-directory "/gnuserv"))
+ '(groovy-indent-offset 2)
+ '(gutter-buffers-tab-enabled nil)
+ '(indent-tabs-mode nil)
+ '(inferior-lisp-program "/opt/homebrew/bin/sbcl")
+ '(js-indent-level 2)
+ '(js2-bounce-indent-p t)
+ '(js2-cleanup-whitespace t)
+ '(js2-indent-on-enter-key t)
+ '(lisp-no-popper t)
+ '(load-home-init-file t t)
+ '(max-lisp-eval-depth 40000)
+ '(max-specpdl-size 80040 t)
+ '(package-selected-packages
+   '(sly gdscript-mode format-all go-mode forge magit cider cider-decompile clj-refactor cljr-ivy clojure-essential-ref clojure-mode clojure-quick-repls ztree powershell json-mode company cargo flycheck-rust rust-mode rust-playground yaml-mode slime-fuzzy rustfmt ruby-tools ruby-test-mode rspec-mode request racer python-mode puppet-mode paredit-menu org nrepl-ritz nrepl-decompile markdown-mode linum-relative groovy-mode flymake-rust cm-mode ac-slime ac-cider))
+ '(paren-mode 'sexp nil (paren))
+ '(query-user-mail-address nil)
+ '(reb-re-syntax 'string)
+ '(ruby-indent-level 4)
+ '(safe-local-variable-values
+   '((cider-shadow-cljs-default-options . "app")
+     (cider-shadow-watched-builds
+      ("app"))))
+ '(show-paren-mode t)
+ '(show-trailing-whitespace t)
+ '(slime-backend "swank-loader.lisp")
+ '(sound-default-alist nil)
+ '(sound-load-alist nil)
+ '(tags-auto-read-changed-tag-files t)
+ '(tool-bar-mode nil)
+ '(vc-diff-switches nil)
+ '(vc-svn-diff-switches '("--diff-cmd" "diff" "-x" "-bu"))
+ '(visible-bell t))
+
+(if (eq system-type "darwin")
+    (progn
+      (custom-set-variables
+       '(browse-url-browser-function 'browse-url-default-macosx-browser)
+      '(ns-alternate-modifier 'meta)
+      '(ns-command-modifier nil)
+      '(gdscript-godot-executable "/Applications/Godot.app/Contents/MacOS/Godot")
+      )
+      (setq exec-path
+            (append exec-path
+                    '("/Applications/Emacs.app/Contents/MacOS/libexec"
+                      "/Applications/Emacs.app/Contents/MacOS/bin"
+                      "/opt/homebrew/bin")))))
+
+(custom-set-faces
+ ;; custom-set-faces was added by Custom.
+ ;; If you edit it by hand, you could mess it up, so be careful.
+ ;; Your init file should contain only one such instance.
+ ;; If there is more than one, they won't work right.
+ '(default ((t (:stipple nil :background "White" :foreground "Black" :inverse-video nil :box nil :strike-through nil :overline nil :underline nil :slant normal :weight normal :height 100 :width normal :foundry "apple" :family "Monaco"))))
+ '(bold-italic ((t (:bold t :italic t))))
+ '(develock-whitespace-face-3 ((t nil)))
+ '(font-lock-comment-face ((t (:foreground "#903030"))))
+ '(font-lock-keyword-face ((((class color) (background light)) (:foreground "#ca9a00"))))
+ '(italic ((t (:italic t)))))
+(put 'magit-edit-line-commit 'disabled nil)
+
+(load "local.el")

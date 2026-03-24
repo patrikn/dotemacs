@@ -1,0 +1,270 @@
+;; -*- mode: emacs-lisp; coding: emacs-mule; -*-
+;; --------------------------------------------------------------------------
+;; Desktop File for Emacs
+;; --------------------------------------------------------------------------
+;; Created Tue Feb 26 16:08:24 2008
+;; Desktop file format version 206
+;; Emacs version 22.1.50.1
+
+;; Global section:
+(setq desktop-missing-file-warning nil)
+(setq tags-file-name nil)
+(setq tags-table-list nil)
+(setq search-ring '("gettotalnof" "<pre" "update" "setpro" "theprovider" "getprovider()" "connection"))
+(setq regexp-search-ring nil)
+(setq register-alist '((48 . "        cmServer.findContentIdsBySearchExpression(searchExpr, 2, 1);\n        modify().returnValue(new VersionedContentId[] {cid2, cid3, cid4, cid5});\n")))
+
+;; Buffer section -- buffers listed in same order as in buffer list:
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/old-core/admin-gui/src/test/java/com/polopoly/cm/app/orchid/model/impl/ContentDBSequenceModelTest.java"
+  "ContentDBSequenceModelTest.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  2053
+  '(1929 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/old-core/admin-gui/src/main/java/com/polopoly/cm/app/orchid/model/impl/ContentDBSequenceModel.java"
+  "ContentDBSequenceModel.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  2454
+  '(2535 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/old-core/admin-gui/src/main/java/com/polopoly/cm/app/orchid/model/impl/ContentDBSequenceModel.java.~45136~"
+  "ContentDBSequenceModel.java.~45136~"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  3499
+  '(nil nil)
+  t
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/src/applications/greenfieldtimes/README.html"
+  "README.html"
+  'nxml-mode
+  nil
+  3281
+  '(3294 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . utf-8-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/src/applications/greenfieldtimes/src/web/dispatcher/WEB-INF/web.xml"
+  "web.xml"
+  'nxml-mode
+  nil
+  1017
+  '(21301 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . mule-utf-8-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/old-core/siteengine-presentation/src/main/java/com/polopoly/siteengine/dispatcher/webalias/SiteBasedWebAliasRedirector.java"
+  "SiteBasedWebAliasRedirector.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  3491
+  '(nil nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-dos)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/old-core/siteengine-presentation/src/main/java/com/polopoly/siteengine/dispatcher/sitealias/SiteAliasFilter.java"
+  "SiteAliasFilter.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  5447
+  '(nil nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-dos)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/old-core/siteengine-presentation/src/main/java/com/polopoly/siteengine/dispatcher/servletmapper/UrlToServletMapperFilter.java"
+  "UrlToServletMapperFilter.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  4051
+  '(4049 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-dos)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/core/management-api/src/main/java/com/polopoly/management/ManagedBeanRegistry.java"
+  "ManagedBeanRegistry.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  1605
+  '(1071 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . iso-latin-1-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/core/management-j2ee/src/main/java/com/polopoly/management/jmx/JMXManagedBeanRegistry.java"
+  "JMXManagedBeanRegistry.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  9113
+  '(9714 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . iso-latin-1-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/core/management-internal-j2se/src/main/java/com/polopoly/management/StandardManagedBeanName.java"
+  "StandardManagedBeanName.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  603
+  '(1761 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . iso-latin-1-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/core/application-j2se/src/main/java/com/polopoly/application/StandardApplication.java"
+  "StandardApplication.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  8976
+  '(nil nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/core/application-j2ee/src/main/java/com/polopoly/application/servlet/ApplicationServletUtil.java"
+  "ApplicationServletUtil.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  6927
+  '(7008 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/old-core/old-package/src/main/java/com/polopoly/pear/impl/PEARModuleContainer.java"
+  "PEARModuleContainer.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  5207
+  '(nil nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/old-core/old-package/src/main/java/com/polopoly/pear/ApplicationFactory.java"
+  "ApplicationFactory.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  40864
+  '(46002 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/old-core/old-package/src/main/java/com/polopoly/application/PEARConnectionProperties.java"
+  "PEARConnectionProperties.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  2909
+  '(1882 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/core/config-internal-j2se/src/main/java/com/polopoly/application/BackedupConnectionProperties.java"
+  "BackedupConnectionProperties.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  1953
+  '(3232 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/core/config-j2se/src/main/java/com/polopoly/application/ConnectionProperties.java"
+  "ConnectionProperties.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  8539
+  '(2254 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/old-core/old-package/src/main/java/com/polopoly/cm/client/PEARCmClient.java"
+  "PEARCmClient.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  15791
+  '(nil nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/core/system-tests/src/main/java/com/polopoly/pear/LegacyApplicationFactoryTest.java"
+  "LegacyApplicationFactoryTest.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  2033
+  '(nil nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/core/legacy-cm-j2ee/src/main/java/com/polopoly/cm/client/CmClient.java"
+  "CmClient.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  22153
+  '(9577 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/core/application-j2se/src/main/java/com/polopoly/application/ProductVersionBean.java"
+  "ProductVersionBean.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode)
+  649
+  '(nil nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
+(desktop-create-buffer 206
+  "/Users/patno/trees/trunk/old-core/old-package/src/main/java/com/polopoly/pear/ServletApplicationFactory.java"
+  "ServletApplicationFactory.java"
+  'jde-mode
+  '(abbrev-mode jde-bug-minor-mode jde-plugin-minor-mode semantic-idle-scheduler-mode senator-minor-mode flymake-mode)
+  443
+  '(4 nil)
+  nil
+  nil
+  '((buffer-file-coding-system . undecided-unix)))
+
