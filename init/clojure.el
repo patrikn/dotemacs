@@ -1,7 +1,5 @@
 
 
-(require 'ac-cider)
-
 (add-hook 'slime-repl-mode-hook 'clojure-mode-font-lock-setup)
 
 (require 'clj-refactor)
